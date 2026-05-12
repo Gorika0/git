@@ -1,3 +1,3 @@
 const age=19
-const name="riya"
-const dob="15/02/2006"
+const name="priya"
+const dob="19/02/2007"
