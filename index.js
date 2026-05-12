@@ -1,3 +1,3 @@
 const age=21
-const name="jorry"
+const name="joorry"
 const dob="01/10/2010"
