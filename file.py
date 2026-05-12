@@ -1,4 +1,4 @@
-name="gori"
-roll no=22
+name="riya"
+roll no=30
 hobby="movies"
 Class="ece"
