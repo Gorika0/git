@@ -1,3 +1,3 @@
-const age=19
-const name="priya"
-const dob="19/02/2007"
+const age=21
+const name="jorry"
+const dob="01/10/2010"
